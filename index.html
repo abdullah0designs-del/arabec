@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عربيكا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="home">
+  <h1>منصة عربيكا</h1>
+  <button onclick="showRegister()">إنشاء حساب</button>
+  <button onclick="showLogin()">تسجيل دخول</button>
+</div>
+
+<!-- تسجيل -->
+<div id="register" class="hide">
+  <h2>إنشاء حساب</h2>
+  <input id="name" placeholder="الاسم">
+  <select id="grade">
+    <option value="">اختر الصف</option>
+    <option>الأول الثانوي</option>
+    <option>الثاني الثانوي</option>
+    <option>الثالث الثانوي</option>
+  </select>
+  <input id="phone" placeholder="رقم الهاتف">
+  <input id="password" placeholder="كلمة المرور" type="password">
+  <button onclick="register()">إنشاء</button>
+</div>
+
+<!-- دخول -->
+<div id="login" class="hide">
+  <h2>تسجيل دخول</h2>
+  <input id="loginPhone" placeholder="رقم الهاتف">
+  <input id="loginPass" placeholder="كلمة المرور" type="password">
+  <button onclick="login()">دخول</button>
+</div>
+
+<!-- صفحة الطالب -->
+<div id="student" class="hide">
+  <h2 id="studentName"></h2>
+  <button onclick="showLessons()">📚 دروسي</button>
+  <div id="lessons"></div>
+</div>
+
+<!-- صفحة المدير -->
+<div id="admin" class="hide">
+  <h2>لوحة المدير</h2>
+  <input id="adminTitle" placeholder="عنوان الدرس">
+  <select id="adminGrade">
+    <option>الأول الثانوي</option>
+    <option>الثاني الثانوي</option>
+    <option>الثالث الثانوي</option>
+  </select>
+  <button onclick="addLesson()">➕ إضافة درس</button>
+  <div id="adminLessons"></div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
